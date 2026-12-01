@@ -11,6 +11,9 @@ public class StudentProfile {
         System.out.println("Name: Nur Intan Sahrizah Binti Othman");
         System.out.println("Student ID: S8801");
         System.out.println("Programme: Bachelor of Computer Science with Maritime Informatics");
+        
+        System.out.println("Semester: Semester 1");
+        System.out.println("Favourite Language: Java");
     }
     
 }
